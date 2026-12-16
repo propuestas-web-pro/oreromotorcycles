@@ -1,8 +1,36 @@
 {
-  "cloudRevision": 3,
-  "updatedAt": 1797413311951,
-  "updatedAtISO": "2026-12-16T09:28:31.951Z",
+  "cloudRevision": 4,
+  "updatedAt": 1797414012372,
+  "updatedAtISO": "2026-12-16T09:40:12.372Z",
   "inventory": [
+    {
+      "id": "prod_1797414010193",
+      "brand": "HONDA",
+      "model": "CB125F",
+      "title": "HONDA CB125F",
+      "category": "ocasion",
+      "type": "naked",
+      "a2": false,
+      "license": "Permiso B (3 años) o A1",
+      "cc": "125 cc",
+      "power": "12 CV",
+      "itv": "Al día",
+      "price": "2200 €",
+      "priceCash": 2200,
+      "financeFrom": 38,
+      "year": 2024,
+      "km": "14000",
+      "image": "assets/uploads/prod_1797414010193_1797414010239.jpg",
+      "status": "disponible",
+      "badge": "Ocasión",
+      "desc": "Vehículo revisado y disponible en nuestra exposición de Calle San Agustín 18, Orihuela.",
+      "features": [
+        "Cilindrada: 125 cc · Potencia: 12 CV",
+        "Compatible con Permiso B (3 años) o A1",
+        "Revisión completa de 60 puntos de seguridad en nuestro taller oficial",
+        "Gestión documental e intermediación transparente en Calle San Agustín 18"
+      ]
+    },
     {
       "id": "prod_1797413309087",
       "brand": "ZONTES",
